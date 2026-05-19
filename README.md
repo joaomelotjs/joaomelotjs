@@ -5,4 +5,4 @@ Construindo portfólio com projetos reais, deploy em produção e documentação
 
 **Stack atual:** Python · Pandas · SQLAlchemy · PostgreSQL · Streamlit · Power BI · SQL
 
-📌 Projeto principal: [API Price Pipeline](link) — pipeline ETL com deploy ao vivo
+ 📌 Projeto principal: [API Price Pipeline](https://github.com/joaomelotjs/api_price_pipeline) — pipeline ETL com deploy ao vivo
